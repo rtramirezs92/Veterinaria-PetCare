@@ -1,0 +1,55 @@
+﻿@model IEnumerable<Veterinaria_PetCare.Models.Mascota>
+
+@{
+	ViewData["Title"] = "Mascotas Registradas";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+@if (TempData["Mensaje"] is string msg)
+{
+	<div class="alert alert-success" role="alert">
+		@msg
+	</div>
+}
+
+<p>
+	<a class="btn-primary" asp-controller="Mascotas" asp-action="Registrar">+ Nueva Mascota</a>
+</p>
+
+@if (!Model.Any())
+{
+	<p>No hay personas registradas aun</p>
+}
+else
+{
+	<table class="table table-striped">
+		<thead>
+			<tr>
+				<th>Id</th>
+				<th>Nombre_Mascota</th>
+				<th>Especie</th>
+				<th>Raza</th>
+				<th>Edad</th>
+				<th>Nombre_Dueño</th>
+				<th>Telefono</th>
+				<th>Fecha</th>
+			</tr>
+		</thead>
+		<tbody>
+			@foreach(var m in Model)
+			{
+				<tr>
+					<td>@m.Id</td>
+					<td>@m.Nombre_Mascota</td>
+					<td>@m.Especie</td>
+					<td>@m.Raza</td>
+					<td>@m.Edad</td>
+					<td>@m.Nombre_Dueño</td>
+					<td>@m.Telefono</td>
+					<td>@m.Fecha</td>
+				</tr>
+			}
+		</tbody>
+	</table>
+}

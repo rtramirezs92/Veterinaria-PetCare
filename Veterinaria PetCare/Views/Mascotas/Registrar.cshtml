@@ -1,0 +1,79 @@
+﻿@model Veterinaria_PetCare.Models.Mascota
+
+@{
+	ViewData["Title"] = "Registrar mascota";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<form asp-action="Registrar" method="post">
+
+	<div asp-asp-validation-summary="ModelOnly" class="text-danger"></div>
+	@*Nombre Mascota*@
+	<div class="mb-3">
+		<label asp-for="Nombre_Mascota" class="form-label"></label>
+		<input asp-for="Nombre_Mascota" class="form-control">
+		<span class="text-danger" asp-validation-for="Nombre_Mascota"></span>
+
+	</div>
+
+	<div asp-asp-validation-summary="ModelOnly" class="text-danger"></div>
+	@*Especie*@
+	<div class="mb-3">
+		<label asp-for="Especie" class="form-label"></label>
+		<input asp-for="Especie" class="form-control">
+		<span class="text-danger" asp-validation-for="Especie"></span>
+
+	</div>
+
+	<div asp-asp-validation-summary="ModelOnly" class="text-danger"></div>
+	@*Raza*@
+	<div class="mb-3">
+		<label asp-for="Raza" class="form-label"></label>
+		<input asp-for="Raza" class="form-control">
+		<span class="text-danger" asp-validation-for="Raza"></span>
+
+	</div>
+
+	<div asp-asp-validation-summary="ModelOnly" class="text-danger"></div>
+	@*Edad*@
+	<div class="mb-3">
+		<label asp-for="Edad" class="form-label"></label>
+		<input asp-for="Edad" class="form-control">
+		<span class="text-danger" asp-validation-for="Edad"></span>
+
+	</div>
+
+	<div asp-asp-validation-summary="ModelOnly" class="text-danger"></div>
+	@*Dueño*@
+	<div class="mb-3">
+		<label asp-for="Nombre_Dueño" class="form-label"></label>
+		<input asp-for="Nombre_Dueño" class="form-control">
+		<span class="text-danger" asp-validation-for="Nombre_Dueño"></span>
+
+	</div>
+
+	<div asp-asp-validation-summary="ModelOnly" class="text-danger"></div>
+	@*Telefono*@
+	<div class="mb-3">
+		<label asp-for="Telefono" class="form-label"></label>
+		<input asp-for="Telefono" class="form-control">
+		<span class="text-danger" asp-validation-for="Telefono"></span>
+
+	</div>
+
+	<div asp-asp-validation-summary="ModelOnly" class="text-danger"></div>
+	@*Fecha*@
+	<div class="mb-3">
+		<label asp-for="Fecha" class="form-label"></label>
+		<input asp-for="Fecha" class="form-control">
+		<span class="text-danger" asp-validation-for="Fecha"></span>
+
+	</div>
+
+	<button type="submit" class="btn btn-success">Enviar</button>
+
+	<a class="btn btn-secondary" asp-action="Index" >Volver</a>
+
+
+</form>
